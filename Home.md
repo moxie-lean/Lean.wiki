@@ -6,7 +6,7 @@
 
 Here you will find information about the: 
 
-- Installation
+- [Installation](https://github.com/moxienyc/Moxie-Lean/wiki/Installation-process)
 - Features
  - [Gulp commands available](https://github.com/moxienyc/Moxie-Lean/wiki/Gulp-commands)
  - PHP Features
