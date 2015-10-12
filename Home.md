@@ -1,4 +1,8 @@
-Welcome to the Moxie Lean wiki!
+
+
+# Welcome to the Moxie Lean wiki!!
+[![Getmoxied](https://getmoxied.net/wp-content/uploads/2015/10/8808755-150x150.png)](https://getmoxied.net/)
+---
 
 Here you will find information about the: 
 
