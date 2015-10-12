@@ -2,8 +2,17 @@
 
 # Commands
 - [Default task](#default-task)
-- [Watch tasks](#watch-tasks]
-- [Continuous Integration](#continuous-integration)
+- [Watch tasks](#watch-tasks)
+ - [watch:all](#watchall)
+ - [watch:php](#watchphp)
+ - [watch:js](#watchjs)
+ - [watch:sass](#watchsass)
+- [Continuous Integration](#continuous-integration-ci)
+ - [ci](#ci)
+ - [php:ci](#phpci)
+ - [js:ci](#jsci)
+ - [js:hint-ci](#jshintci)
+ - [js:cs-ci](#jscsci)
 
 # Default task
 
