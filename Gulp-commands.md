@@ -1,9 +1,9 @@
 > Here you can find all the available commands from `gulp` some of them can make your life more easier. 
 
 # Commands
-- Default task
-- Watch tasks
-- Continuous Integration
+- [Default task](#default-task)
+- [Watch tasks](#watch-tasks]
+- [Continuous Integration](#continuous-integration)
 
 # Default task
 
@@ -23,7 +23,7 @@ On your terminal, this tasks do the following:
 
 # Watch tasks
 
-### watch:all
+## watch:all
 
 This tasks review all changes in the `.php`, `.js` and `.css` files and for every change in any of those files do the following: 
 
@@ -31,7 +31,7 @@ This tasks review all changes in the `.php`, `.js` and `.css` files and for ever
 2. For any change on a `.js` file will creates the latest version of the compiled `js` and minifed version as well.
 3. For any change on a `.scss` file will compile this files and creates the css version of those.
 
-#### Usage
+### Usage
 
 ```shell
 gulp watch:all
@@ -39,11 +39,11 @@ gulp watch:all
 
 **Note: You can stop this command with: `ctrl + c`.**
 
-### watch:php
+## watch:php
 
 This command do only one single thing and this is watch any change on a `.php` file, if there is a new change then will run the `php:lint`task to see if there is any code standard error in the `php` files.
 
-#### Usage
+### Usage
 
 ```shell
 gulp watch:php
@@ -51,14 +51,14 @@ gulp watch:php
 
 **Note: You can stop this command with: `ctrl + c`.**
 
-### watch:js
+## watch:js
 
 This command do only one single thing and this is watch any change on a `.js` file, if there is a new change then will run the `js`task to create two `.js` files, from all other files: 
 
 - one unminifed version with all the combination from the other `js` files with a source map (for development).
 - and minified version from the last one mentioned above, without a source map (for production).
 
-#### Usage
+### Usage
 
 ```shell
 gulp watch:js
@@ -66,14 +66,14 @@ gulp watch:js
 
 **Note: You can stop this command with: `ctrl + c`.**
 
-### watch:sass
+## watch:sass
 
 This command do only one single thing and this is watch any change on a `.scss` file, if there is a new change then will run the `styles`task to create two `.css` files, from all compilation of sass: 
 
 - An unminifed and uncompress version of css with a source map (for development).
 - Minified and compress version of csss without a source map (for production).
 
-#### Usage
+### Usage
 
 ```shell
 gulp watch:sass
@@ -82,41 +82,41 @@ gulp watch:sass
 **Note: You can stop this command with: `ctrl + c`.**
 
 
-## Continuous Integration (CI)
+# Continuous Integration (CI)
 
 For CI we have validation for PHP and JS files, for PHP we follow the [code standard from Wordpress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/) and for the JS we follow the standard from [airbnb](https://github.com/airbnb/javascript). 
 
 This will allow you to integrate your project with travis to have consistent code across the project. 
 
-### ci
+## ci
 
 This tasks execute `js:ci` and `php:ci` (more information about this tasks below) in order to validate the code standard from php and JS. if there is an error this tasks will exit the gulp tasks with exit code of `1` this maybe useful for travis. 
 
-#### Usage
+### Usage
 
 ```shell
 gulp ci
 ```
 
-### php:ci
+## php:ci
 
 This task will run the validation of the code standard in the specified in the array `phpFiles`, this array of files can be modified in the `gulpfile.js` in order to exclude or add more files. 
 
 Will validate agains the rules from the PHPSniffer to see if the code matches the rules from WP Standard for PHP. It will exit with code `1` and generate an error in the gulp execution. 
 
-#### Usage
+### Usage
 
 ```shell
 gulp php:ci
 ```
 
-### js:ci
+## js:ci
 
 This task will run the validation of the code standard in the specified in the array `jsFiles` this array of files, can be modified in the `gulpfile.js` in order to exclude or add more files. 
 
 Will validate agains the rules from the `.jshintrc` and `.jscsrc` to see if the code matches the rules from airbnb for the JS files. It will exit with code `1` and generate an error in the gulp execution. 
 
-#### Usage
+### Usage
 
 ```shell
 gulp js:ci
@@ -124,21 +124,21 @@ gulp js:ci
 
 This task depend in another two tasks: 
 
-### js:hint-ci
+## js:hint-ci
 
 Will validate agains the rules from the `.jshintrc`  to see if the code matches the rules from airbnb for the JS files. It will exit with code `1` and generate an error in the gulp execution.
 
-#### Usage
+### Usage
 
 ```shell
 gulp js:hint-ci
 ``` 
 
-### js:cs-ci
+## js:cs-ci
 
 Will validate agains the rules from the `.jscsrc`  to see if the code matches the rules from airbnb for the JS files. It will exit with code `1` and generate an error in the gulp execution.
 
-#### Usage
+### Usage
 
 ```shell
 gulp js:hint-ci
