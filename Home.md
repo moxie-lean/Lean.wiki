@@ -9,7 +9,7 @@ Here you will find information about the:
 - [Installation](https://github.com/moxienyc/Moxie-Lean/wiki/Installation-process)
 - Features
  - [Gulp commands available](https://github.com/moxienyc/Moxie-Lean/wiki/Gulp-commands)
- - PHP Features
+ - [PHP Features](https://github.com/moxienyc/Moxie-Lean/wiki/PHP-Features)
  - Continuous integration using travis. 
 
 If you find any error or problem using this wiki, feel free to open a [new issue](https://github.com/moxienyc/Moxie-Lean/issues) about this and we will take a look as soon as possible.
