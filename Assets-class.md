@@ -2,7 +2,7 @@
 
 - [Description](#description)
 - [Usage](#usage)
-- [Properties]()
+- [Properties](#properties-of-the-argument)
 - [Example](#example)
 
 ## Description
