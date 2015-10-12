@@ -11,8 +11,8 @@
  - [ci](#ci)
  - [php:ci](#phpci)
  - [js:ci](#jsci)
- - [js:hint-ci](#jshintci)
- - [js:cs-ci](#jscsci)
+ - [js:hint-ci](#jshint-ci)
+ - [js:cs-ci](#jscs-ci)
 
 # Default task
 
