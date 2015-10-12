@@ -6,7 +6,15 @@
  - [styles](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation#styles)
  - [styles:minify](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation#stylesminify)
  - [styles:combine](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation#stylescombine)
-- [JS Compilation](#js-compilation)
+- [JS Compilation](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation)
+ - [js](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#js)
+ - [js:minify](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#jsminify)
+ - [js:combine](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#jscombine)
+ - [js:lint](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#jslint)
+ - [js:hint](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#jshint)
+ - [js:cs](https://github.com/moxienyc/Moxie-Lean/wiki/%5Bgulp%5D-JS-Compilation#jscs)
+ - [js:hint-ci](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-Continuous-Integration-(CI)#jshint-ci)
+ - [js:cs-ci](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-Continuous-Integration-(CI)#jscs-ci)
 - [Watch tasks](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-Watch-tasks)
  - [watch:all](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-Watch-tasks#watchall)
  - [watch:php](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-Watch-tasks#watchphp)
@@ -34,5 +42,3 @@ On your terminal, this tasks do the following:
 3. Keep watching any change on any `.js` or `.scss` file to execute again task number 1 and 2.
 
 **Note: You can stop this command with: `ctrl + c`.**
-
-# JS Compilation
