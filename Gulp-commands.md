@@ -2,6 +2,11 @@
 
 # Commands
 - [Default task](#default-task)
+- [sass compilation](#sass-compilation)
+ - [styles](#styles)
+ - [styles:minify](#stylesminify)
+ - [styles:combine](#stylescombine)
+- [JS Compilation](#js-compilation)
 - [Watch tasks](#watch-tasks)
  - [watch:all](#watchall)
  - [watch:php](#watchphp)
@@ -30,7 +35,7 @@ On your terminal, this tasks do the following:
 
 **Note: You can stop this command with: `ctrl + c`.**
 
-# SASS compilation
+# sass compilation
 
 ## styles
 
