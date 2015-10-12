@@ -3,7 +3,7 @@
 This tasks will compile the `.scss` files into `.css` files (2 files to be exact) it will: 
 
 - Compile the sass files into one two single files: `style.css` and `style-min.css`.
-- `style.css` has a source map for faster access to the original sass files and is unminified.
+- `style.css` has a source map to faster access to the original sass files and is unminified.
 - `style-min.css` is the minified and compress version of the `css`.
 
 ### Usage
