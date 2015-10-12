@@ -49,7 +49,7 @@ gulp js:lint
 
 ## js:hint
 
-It will apply the rules from `.jshintrc` file against the `.js` files specified in the `jsFiles` array. To make sure we follow the airbnb style guide for `js` files.  This tasks does not break the gulp execution as `js:hint-ci` does. 
+It will apply the rules from `.jshintrc` file against the `.js` files specified in the `jsFiles` array. To make sure we follow the [airbnb style guide](https://github.com/airbnb/javascript) for `js` files.  This tasks does not break the gulp execution as `js:hint-ci` does. 
 
 ### Usage
 
@@ -59,7 +59,7 @@ gulp js:hint
 
 ## js:cs
 
-It will apply the rules from `.jshintrc` file against the `.js` files specified in the `jsFiles` array. To make sure we follow the airbnb style guide for `js` files. This tasks does not break the gulp execution as `js:cs-ci` does. 
+It will apply the rules from `.jshintrc` file against the `.js` files specified in the `jsFiles` array. To make sure we follow the [airbnb style guide](https://github.com/airbnb/javascript) for `js` files. This tasks does not break the gulp execution as `js:cs-ci` does. 
 
 ### Usage
 
