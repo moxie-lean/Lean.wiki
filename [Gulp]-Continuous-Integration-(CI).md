@@ -1,4 +1,4 @@
-For CI we have validation for PHP and JS files, for PHP we follow the [code standard from Wordpress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/) and for the JS we follow the standard from [airbnb](https://github.com/airbnb/javascript). 
+For CI we have validation for PHP and JS files, for PHP we follow the [code standard from WordPress](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/) and for the JS we follow the standard from [airbnb](https://github.com/airbnb/javascript). 
 
 This will allow you to integrate your project with travis to have consistent code across the project. 
 
