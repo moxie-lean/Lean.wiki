@@ -2,6 +2,7 @@
 
 # Commands
 - [Default task](#default-task)
+- [assets task](#assets-task)
 - [sass compilation](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation)
  - [styles](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation#styles)
  - [styles:minify](https://github.com/moxienyc/Moxie-Lean/wiki/%5BGulp%5D-sass-compilation#stylesminify)
