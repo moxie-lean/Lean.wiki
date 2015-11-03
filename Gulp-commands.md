@@ -42,3 +42,13 @@ On your terminal, this tasks do the following:
 3. Keep watching any change on any `.js` or `.scss` file to execute again task number 1 and 2.
 
 **Note: You can stop this command with: `ctrl + c`.**
+
+# Assets task
+
+This task is executed when you run: 
+
+```shell
+gulp assets
+```
+
+This task does two things compiles the sass files into CSS files and creates a unique JS file. Executes the `gulp js` and the `gulp styles` tasks in one single command.
